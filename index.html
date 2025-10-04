@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng Ký Khóa Học</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <form id="registerForm" class="form-container">
+      <h2>Đăng Ký Khóa Học</h2>
+      <label for="name">Họ và Tên:</label>
+      <input type="text" name="name" id="name" placeholder="Nhập Họ và Tên..."><br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" name="email" id="email" placeholder="Nhập Email"><br><br>
+
+      <label for="phone">Số điện thoại:</label>
+      <input type="tel" name="phone" id="phone" placeholder="Nhập SDT"><br><br>
+
+      <label for="course">Khóa học:</label>
+      <select id="course" name="course" required>
+        <option value="">Chọn khóa học</option>
+        <option>Lập trình Web</option>
+        <option>Cơ sở dữ liệu</option>
+        <option>Mạng máy tính</option>
+      </select>
+
+      <div class="radio-group">
+        <label>Ca học:</label>
+        <label><input type="radio" name="shift" value="Sáng" required> Sáng</label>
+        <label><input type="radio" name="shift" value="Tối"> Tối</label>
+      </div>
+
+      <div class="btn-group">
+        <button type="submit" class="btn-submit">Đăng Ký</button>
+        <button type="reset" class="btn-reset">Xóa Form</button>
+      </div>
+    </form>
+    <!-- ...existing code... -->
+    <script src="js/script.js"></script>
+</body>
+</html>
